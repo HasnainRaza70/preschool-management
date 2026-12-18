@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head th:replace="~{layout/base :: common-head(${title})}"></head>
+<body>
+    <div th:replace="~{layout/base :: header}"></div>
+
+    <!-- Header Banner -->
+    <section class="py-5 bg-light text-center" style="background: radial-gradient(circle at 10% 20%, #c2e9fb 0%, #a1c4fd 100%);">
+        <div class="container py-4">
+            <h1 class="fw-bold mb-2">Admission Inquiry</h1>
+            <p class="text-muted lead">Fill out the form below to apply for admission at Rainbow Preschool Saphale</p>
+        </div>
+    </section>
+
+    <!-- Admission Form Section -->
+    <section class="section-padding">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div class="form-card">
+                        
+                        <div class="text-center mb-5">
+                            <span class="badge bg-danger mb-2">Academic Year 2026-27</span>
+                            <h2 class="fw-bold text-navy">Online Registration Form</h2>
+                            <p class="text-muted">All fields are mandatory. Please provide accurate details.</p>
+                        </div>
+                        
+                        <!-- Form submits to PublicController action -->
+                        <form id="admissionForm" th:action="@{/admission-form}" th:object="${application}" method="post">
+                            
+                            <!-- Student Name -->
+                            <div class="mb-4">
+                                <label for="studentName" class="form-label">Student Full Name</label>
+                                <input type="text" class="form-control" th:field="*{studentName}" id="studentName" placeholder="Enter student's full name" th:errorclass="is-invalid">
+                                <div class="error-feedback" th:if="${#fields.hasErrors('studentName')}" th:errors="*{studentName}"></div>
+                            </div>
+                            
+                            <!-- Parent Name -->
+                            <div class="mb-4">
+                                <label for="parentName" class="form-label">Parent / Guardian Name</label>
+                                <input type="text" class="form-control" th:field="*{parentName}" id="parentName" placeholder="Enter parent's full name" th:errorclass="is-invalid">
+                                <div class="error-feedback" th:if="${#fields.hasErrors('parentName')}" th:errors="*{parentName}"></div>
+                            </div>
+                            
+                            <div class="row g-4 mb-4">
+                                <!-- Mobile Number -->
+                                <div class="col-md-6">
+                                    <label for="mobileNumber" class="form-label">Mobile Number</label>
+                                    <input type="tel" class="form-control" th:field="*{mobileNumber}" id="mobileNumber" placeholder="10-digit mobile number" th:errorclass="is-invalid">
+                                    <div class="error-feedback" th:if="${#fields.hasErrors('mobileNumber')}" th:errors="*{mobileNumber}"></div>
+                                </div>
+                                <!-- Email Address -->
+                                <div class="col-md-6">
+                                    <label for="email" class="form-label">Email Address</label>
+                                    <input type="email" class="form-control" th:field="*{email}" id="email" placeholder="example@email.com" th:errorclass="is-invalid">
+                                    <div class="error-feedback" th:if="${#fields.hasErrors('email')}" th:errors="*{email}"></div>
+                                </div>
+                            </div>
+                            
+                            <div class="row g-4 mb-4">
+                                <!-- Date of Birth -->
+                                <div class="col-md-6">
+                                    <label for="dob" class="form-label">Date of Birth</label>
+                                    <input type="date" class="form-control" th:field="*{dob}" id="dob" th:errorclass="is-invalid">
+                                    <div class="error-feedback" th:if="${#fields.hasErrors('dob')}" th:errors="*{dob}"></div>
+                                </div>
+                                <!-- Gender -->
+                                <div class="col-md-6">
+                                    <label for="gender" class="form-label">Gender</label>
+                                    <select class="form-select" th:field="*{gender}" id="gender" th:errorclass="is-invalid">
+                                        <option value="">Select Gender</option>
+                                        <option value="Male">Male</option>
+                                        <option value="Female">Female</option>
+                                        <option value="Other">Other</option>
+                                    </select>
+                                    <div class="error-feedback" th:if="${#fields.hasErrors('gender')}" th:errors="*{gender}"></div>
+                                </div>
+                            </div>
+                            
+                            <!-- Address -->
+                            <div class="mb-4">
+                                <label for="address" class="form-label">Residential Address</label>
+                                <textarea class="form-control" th:field="*{address}" id="address" rows="3" placeholder="Enter complete home address" th:errorclass="is-invalid"></textarea>
+                                <div class="error-feedback" th:if="${#fields.hasErrors('address')}" th:errors="*{address}"></div>
+                            </div>
+                            
+                            <!-- Class Selection -->
+                            <div class="mb-5">
+                                <label for="classSelection" class="form-label">Class Seeking Admission In</label>
+                                <select class="form-select" th:field="*{classSelection}" id="classSelection" th:errorclass="is-invalid">
+                                    <option value="">Select Class</option>
+                                    <option value="Junior KG">Junior KG</option>
+                                    <option value="Senior KG">Senior KG</option>
+                                </select>
+                                <div class="error-feedback" th:if="${#fields.hasErrors('classSelection')}" th:errors="*{classSelection}"></div>
+                            </div>
+                            
+                            <button type="submit" class="btn navbar-btn w-100 btn-lg shadow-sm">
+                                <i class="fa-solid fa-paper-plane me-2"></i>Submit Admission Request
+                            </button>
+                        </form>
+                        
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div th:replace="~{layout/base :: footer}"></div>
+</body>
+</html>

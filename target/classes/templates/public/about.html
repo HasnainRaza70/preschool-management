@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head th:replace="~{layout/base :: common-head(${title})}"></head>
+<body>
+    <div th:replace="~{layout/base :: header}"></div>
+
+    <!-- Header Banner -->
+    <section class="py-5 bg-light text-center" style="background: radial-gradient(circle at 10% 20%, #fbc2eb 0%, #a6c1ee 90%);">
+        <div class="container py-4">
+            <h1 class="fw-bold mb-2">About Our School</h1>
+            <p class="text-muted lead">Get to know the foundation, values, and vision of Rainbow Preschool Saphale</p>
+        </div>
+    </section>
+
+    <!-- Welcome Section -->
+    <section class="section-padding">
+        <div class="container">
+            <div class="row align-items-center g-5">
+                <div class="col-lg-6">
+                    <span class="badge bg-primary-subtle text-primary mb-2 fw-semibold">Established 2020</span>
+                    <h2 class="fw-bold mb-4">A Happy Place for Young Learners</h2>
+                    <p class="text-muted">
+                        At **Rainbow Preschool Saphale**, we believe that every child is unique and has the potential to shine bright. Early childhood is the most crucial period for mental, physical, and emotional development. Our school is structured specifically to provide a warm, encouraging atmosphere where children can take their first educational steps with confidence.
+                    </p>
+                    <p class="text-muted">
+                        We blend play-based methods with modern learning concepts. By providing kids with structured choices, creative play, and hands-on activities, we foster self-confidence and an ongoing interest in discovering new things.
+                    </p>
+                </div>
+                <div class="col-lg-6">
+                    <div class="p-4 bg-white rounded-4 shadow-sm" style="border: 1px solid rgba(0,0,0,0.05);">
+                        <h4 class="fw-bold text-primary mb-3"><i class="fa-solid fa-quote-left me-2 text-danger"></i>Principal's Message</h4>
+                        <p class="fst-italic text-muted">
+                            "Welcome to Rainbow Preschool Saphale. Our goal is to make every child feel secure, valued, and excited about learning. We don't just teach children alphabets and numbers; we cultivate kindness, curiosity, and coordination. I welcome all parents to join our school family and co-author a bright future for our little learners."
+                        </p>
+                        <hr>
+                        <div class="d-flex align-items-center gap-3">
+                            <div class="bg-primary text-white rounded-circle d-flex align-items-center justify-content-center" style="width: 50px; height: 50px;">
+                                <i class="fa-solid fa-user-tie"></i>
+                            </div>
+                            <div>
+                                <h6 class="fw-bold mb-0">Mrs. Anjali Patil</h6>
+                                <small class="text-muted">Principal, Rainbow Preschool</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Vision & Mission -->
+    <section class="section-padding bg-light">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-md-6">
+                    <div class="p-5 bg-white rounded-4 shadow-sm h-100 border-start border-5 border-danger">
+                        <div class="d-inline-flex p-3 bg-danger-subtle text-danger rounded-3 mb-4">
+                            <i class="fa-solid fa-eye fa-2x"></i>
+                        </div>
+                        <h3 class="fw-bold mb-3">Our Vision</h3>
+                        <p class="text-muted mb-0">
+                            To be a premier learning center where every child receives the foundation to develop into a creative, confident, and compassionate individual. We aim to inspire a lifelong love of learning and prepare children for a bright future.
+                        </p>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="p-5 bg-white rounded-4 shadow-sm h-100 border-start border-5 border-success">
+                        <div class="d-inline-flex p-3 bg-success-subtle text-success rounded-3 mb-4">
+                            <i class="fa-solid fa-bullseye fa-2x"></i>
+                        </div>
+                        <h3 class="fw-bold mb-3">Our Mission</h3>
+                        <p class="text-muted mb-0">
+                            Our mission is to provide an inclusive, safe, and engaging environment. We strive to stimulate cognitive, physical, emotional, and social development through play-based and interactive curriculum practices. We aim to collaborate with parents to support child growth.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Academic Levels -->
+    <section class="section-padding">
+        <div class="container text-center">
+            <h2 class="section-title mb-5">Our Class Programs</h2>
+            <div class="row g-4 justify-content-center">
+                <div class="col-md-5">
+                    <div class="p-4 bg-white rounded-4 shadow-sm border border-light h-100">
+                        <span class="badge bg-danger mb-3">Ages: 3.5 - 4.5 Years</span>
+                        <h3 class="fw-bold mb-3 text-danger">Junior KG</h3>
+                        <p class="text-muted">
+                            Focuses on language acquisition, basic pre-math skills, social-emotional development, and physical coordination. We use interactive sound modules, picture books, and craft activities to stimulate interest.
+                        </p>
+                    </div>
+                </div>
+                <div class="col-md-5">
+                    <div class="p-4 bg-white rounded-4 shadow-sm border border-light h-100">
+                        <span class="badge bg-success mb-3">Ages: 4.5 - 5.5 Years</span>
+                        <h3 class="fw-bold mb-3 text-success">Senior KG</h3>
+                        <p class="text-muted">
+                            Prepares students for primary school entry. Activities focus on writing, fundamental reading/phonics, science exploration, basic addition/subtraction concepts, and structured cooperative games.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div th:replace="~{layout/base :: footer}"></div>
+</body>
+</html>

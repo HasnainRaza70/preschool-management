@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head th:replace="~{layout/base :: common-head(${title})}"></head>
+<body class="bg-light">
+
+    <!-- Header bar representing brand but isolated from public nav -->
+    <div class="rainbow-bar"></div>
+    <div class="py-4 text-center">
+        <a class="navbar-brand justify-content-center text-navy fw-extrabold fs-2" href="/">
+            <i class="fa-solid fa-rainbow text-danger"></i>
+            <span>RAINBOW <span class="brand-rainbow">PRESCHOOL</span></span>
+        </a>
+    </div>
+
+    <div class="container">
+        <div class="card login-card mx-auto">
+            <div class="login-header">
+                <i class="fa-solid fa-lock-open fa-2x mb-3 text-white"></i>
+                <h3 class="fw-bold mb-0 text-white">Admin Portal Login</h3>
+                <small class="text-white-50">Authorized Personnel Only</small>
+            </div>
+            <div class="login-body">
+                
+                <!-- Feedback Alerts -->
+                <div th:if="${errorMessage}" class="alert alert-danger alert-custom alert-dismissible fade show mb-4" role="alert">
+                    <i class="fa-solid fa-triangle-exclamation me-2"></i>
+                    <span th:text="${errorMessage}">Error Message</span>
+                </div>
+                
+                <div th:if="${successMessage}" class="alert alert-success alert-custom alert-dismissible fade show mb-4" role="alert">
+                    <i class="fa-solid fa-circle-check me-2"></i>
+                    <span th:text="${successMessage}">Success Message</span>
+                </div>
+                
+                <!-- Spring Security Login Form -->
+                <form th:action="@{/admin/login}" method="post">
+                    <div class="mb-4">
+                        <label for="username" class="form-label">Username</label>
+                        <div class="input-group">
+                            <span class="input-group-text bg-light border-end-0"><i class="fa-solid fa-user text-muted"></i></span>
+                            <input type="text" class="form-control border-start-0" id="username" name="username" placeholder="Enter username" required autofocus>
+                        </div>
+                    </div>
+                    
+                    <div class="mb-5">
+                        <label for="password" class="form-label">Password</label>
+                        <div class="input-group">
+                            <span class="input-group-text bg-light border-end-0"><i class="fa-solid fa-key text-muted"></i></span>
+                            <input type="password" class="form-control border-start-0" id="password" name="password" placeholder="Enter password" required>
+                        </div>
+                    </div>
+                    
+                    <button type="submit" class="btn navbar-btn w-100 btn-lg shadow">
+                        <i class="fa-solid fa-right-to-bracket me-2"></i>Login to Dashboard
+                    </button>
+                </form>
+                
+                <div class="text-center mt-4">
+                    <a href="/" class="text-decoration-none text-muted small"><i class="fa-solid fa-arrow-left me-1"></i>Back to Public Website</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>

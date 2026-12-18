@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head th:replace="~{layout/base :: common-head(${title})}"></head>
+<body>
+    <div th:replace="~{layout/base :: header}"></div>
+
+    <!-- Header Banner -->
+    <section class="py-5 bg-light text-center" style="background: radial-gradient(circle at 10% 20%, #f5f7fa 0%, #c3cfe2 100%);">
+        <div class="container py-4">
+            <h1 class="fw-bold mb-2">Contact Us</h1>
+            <p class="text-muted lead">Get in touch with us for inquiries, admissions, and campus visits</p>
+        </div>
+    </section>
+
+    <!-- Contact details and inquiry form -->
+    <section class="section-padding">
+        <div class="container">
+            <div class="row g-5">
+                <!-- Info cards -->
+                <div class="col-lg-5">
+                    <h2 class="fw-bold mb-4">Get In Touch</h2>
+                    <p class="text-muted mb-5">
+                        Have questions about our syllabus, activities, timings, or transport? Reach out to us, and our counselor will respond to your queries as soon as possible.
+                    </p>
+                    
+                    <div class="d-flex align-items-start gap-4 mb-4">
+                        <div class="p-3 bg-danger-subtle text-danger rounded-3">
+                            <i class="fa-solid fa-location-dot fa-xl"></i>
+                        </div>
+                        <div>
+                            <h5 class="fw-bold mb-1">Our Location</h5>
+                            <p class="text-muted mb-0">Rainbow Preschool, Saphale, Maharashtra, India</p>
+                        </div>
+                    </div>
+                    
+                    <div class="d-flex align-items-start gap-4 mb-4">
+                        <div class="p-3 bg-success-subtle text-success rounded-3">
+                            <i class="fa-solid fa-phone fa-xl"></i>
+                        </div>
+                        <div>
+                            <h5 class="fw-bold mb-1">Call Us</h5>
+                            <p class="text-muted mb-0">+91 9167867016</p>
+                        </div>
+                    </div>
+                    
+                    <div class="d-flex align-items-start gap-4 mb-4">
+                        <div class="p-3 bg-primary-subtle text-primary rounded-3">
+                            <i class="fa-solid fa-envelope fa-xl"></i>
+                        </div>
+                        <div>
+                            <h5 class="fw-bold mb-1">Email Us</h5>
+                            <p class="text-muted mb-0">info@rainbowpreschool.com</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Stylized Mock Map -->
+                    <div class="mt-5 p-4 rounded-4 bg-light border border-light text-center">
+                        <h6 class="fw-bold text-navy mb-2"><i class="fa-solid fa-map-marked-alt me-2 text-danger"></i>Saphale Campus</h6>
+                        <small class="text-muted d-block mb-3">Conveniently located near Saphale railway station.</small>
+                        <div class="p-3 bg-white rounded-3 shadow-sm text-center text-primary fw-semibold">
+                            <i class="fa-solid fa-route me-1"></i>Directions to Rainbow Preschool
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Inquiry Form -->
+                <div class="col-lg-7">
+                    <div class="form-card">
+                        <h3 class="fw-bold mb-4 text-navy">Send an Inquiry</h3>
+                        <!-- Form submits mock POST -->
+                        <form id="contactForm" onsubmit="alert('Inquiry sent successfully! We will contact you soon.'); return false;">
+                            <div class="row g-3">
+                                <div class="col-md-6">
+                                    <div class="mb-3">
+                                        <label for="contactName" class="form-label">Your Name</label>
+                                        <input type="text" class="form-control" id="contactName" placeholder="Enter your name" required>
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <div class="mb-3">
+                                        <label for="contactEmail" class="form-label">Email Address</label>
+                                        <input type="email" class="form-control" id="contactEmail" placeholder="Enter your email" required>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="mb-3">
+                                <label for="contactSubject" class="form-label">Subject</label>
+                                <input type="text" class="form-control" id="contactSubject" placeholder="Inquiry subject" required>
+                            </div>
+                            <div class="mb-4">
+                                <label for="contactMessage" class="form-label">Message</label>
+                                <textarea class="form-control" id="contactMessage" rows="5" placeholder="Write your message details..." required></textarea>
+                            </div>
+                            <button type="submit" class="btn navbar-btn w-100">
+                                <i class="fa-solid fa-paper-plane me-2"></i>Send Message
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div th:replace="~{layout/base :: footer}"></div>
+</body>
+</html>

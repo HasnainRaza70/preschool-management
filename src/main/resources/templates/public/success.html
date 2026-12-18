@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head th:replace="~{layout/base :: common-head(${title})}"></head>
+<body>
+    <div th:replace="~{layout/base :: header}"></div>
+
+    <section class="section-padding">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-md-7">
+                    <div class="card form-card success-card">
+                        <div class="success-icon">
+                            <i class="fa-solid fa-circle-check"></i>
+                        </div>
+                        <h2 class="fw-bold text-navy mb-3">Submission Successful!</h2>
+                        <p class="text-muted lead mb-4">
+                            Thank you for submitting your admission request to **Rainbow Preschool Saphale**. We have successfully saved your details.
+                        </p>
+                        <div class="p-4 bg-light rounded-4 border border-light text-start mb-5">
+                            <h6 class="fw-bold text-navy mb-2"><i class="fa-solid fa-circle-info me-2 text-primary"></i>What's Next?</h6>
+                            <ul class="mb-0 text-muted ps-3">
+                                <li class="mb-2">Our admissions counselor will review the details.</li>
+                                <li class="mb-2">We will contact you via email or phone within 2 business days.</li>
+                                <li>You will be invited for a campus visit and meeting with the Principal.</li>
+                            </ul>
+                        </div>
+                        <div class="d-flex justify-content-center gap-3">
+                            <a href="/" class="btn btn-outline-primary rounded-pill px-4">
+                                <i class="fa-solid fa-house me-1"></i>Back to Home
+                            </a>
+                            <a href="/contact" class="btn btn-secondary rounded-pill px-4 text-white">
+                                <i class="fa-solid fa-envelope me-1"></i>Contact Us
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div th:replace="~{layout/base :: footer}"></div>
+</body>
+</html>

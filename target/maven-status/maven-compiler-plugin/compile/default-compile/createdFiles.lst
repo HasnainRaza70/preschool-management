@@ -1,0 +1,7 @@
+com\school\admission\SchoolAdmissionApplication.class
+com\school\admission\repository\AdmissionRepository.class
+com\school\admission\config\SecurityConfig.class
+com\school\admission\service\AdmissionService.class
+com\school\admission\controller\AdminController.class
+com\school\admission\controller\PublicController.class
+com\school\admission\entity\AdmissionApplication.class

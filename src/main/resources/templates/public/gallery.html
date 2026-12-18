@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head th:replace="~{layout/base :: common-head(${title})}"></head>
+<body>
+    <div th:replace="~{layout/base :: header}"></div>
+
+    <!-- Header Banner -->
+    <section class="py-5 bg-light text-center" style="background: radial-gradient(circle at 10% 20%, #ff9a9e 0%, #fecfef 99%);">
+        <div class="container py-4">
+            <h1 class="fw-bold mb-2">School Gallery</h1>
+            <p class="text-muted lead">Glimpses of daily activities, events, and learning spaces at Rainbow Preschool</p>
+        </div>
+    </section>
+
+    <!-- Gallery Grid Section -->
+    <section class="section-padding">
+        <div class="container">
+            <div class="row g-4 justify-content-center">
+                <!-- Gallery Item 1 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="gallery-item">
+                        <img th:src="@{/images/class.png}" alt="Smart Classroom">
+                        <div class="gallery-overlay">
+                            <div class="gallery-text">
+                                <span class="badge bg-primary mb-2">Classroom</span>
+                                <h5 class="fw-bold text-white mb-0">Our Smart Classroom</h5>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Gallery Item 2 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="gallery-item">
+                        <img th:src="@{/images/play.png}" alt="Indoor Play Area">
+                        <div class="gallery-overlay">
+                            <div class="gallery-text">
+                                <span class="badge bg-success mb-2">Activities</span>
+                                <h5 class="fw-bold text-white mb-0">Creative Indoor Play Area</h5>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Gallery Item 3 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="gallery-item">
+                        <img th:src="@{/images/celebration.png}" alt="Graduation Event">
+                        <div class="gallery-overlay">
+                            <div class="gallery-text">
+                                <span class="badge bg-danger mb-2">Events</span>
+                                <h5 class="fw-bold text-white mb-0">Graduation & Celebrations</h5>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="mt-5 text-center p-4 bg-light rounded-4 border border-light">
+                <p class="mb-0 text-muted">
+                    <i class="fa-solid fa-circle-info me-2 text-primary"></i>
+                    All images represent the actual layout designs, playrooms, and activity routines maintained at our Saphale campus.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <div th:replace="~{layout/base :: footer}"></div>
+</body>
+</html>

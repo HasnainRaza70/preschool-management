@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head th:replace="~{layout/base :: common-head(${title})}"></head>
+<body>
+    <div th:replace="~{layout/base :: header}"></div>
+
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <div class="container">
+            <div class="row align-items-center g-5">
+                <div class="col-lg-6">
+                    <span class="badge-brand">Admissions Open 2026-27</span>
+                    <h1 class="hero-title text-navy">
+                        Where Every <br>
+                        <span class="text-danger">Child</span> <span class="text-primary">Shines!</span>
+                    </h1>
+                    <p class="hero-subtitle">
+                        Welcome to **Rainbow Preschool Saphale**, where we nurture young minds and build bright futures. Our play-based curriculum inspires children to learn, play, and grow.
+                    </p>
+                    <div class="d-flex flex-wrap gap-3">
+                        <a href="/admission-form" class="btn navbar-btn btn-lg">
+                            <i class="fa-solid fa-file-signature me-2"></i>Apply Online Now
+                        </a>
+                        <a href="/about" class="btn btn-outline-secondary btn-lg rounded-pill px-4">
+                            Learn More About Us
+                        </a>
+                    </div>
+                </div>
+                <div class="col-lg-6 text-center">
+                    <!-- High-quality decorative visual layout replacing default mockup image -->
+                    <div class="p-4 rounded-4 shadow-lg bg-white position-relative" style="border: 1px solid rgba(0,0,0,0.05);">
+                        <div class="rainbow-bar rounded-top position-absolute top-0 start-0 w-100" style="height: 10px;"></div>
+                        <div class="pt-3">
+                            <span class="badge bg-warning text-dark mb-2 fw-bold">TODAY'S LITTLE LEARNERS, TOMORROW'S LEADERS!</span>
+                            <div class="row g-3 mt-2">
+                                <div class="col-6">
+                                    <div class="p-3 bg-light rounded-3 text-center">
+                                        <i class="fa-solid fa-gamepad text-danger fa-2x mb-2"></i>
+                                        <h6 class="fw-bold mb-1">Play & Learn</h6>
+                                        <small class="text-muted">Creative growth</small>
+                                    </div>
+                                </div>
+                                <div class="col-6">
+                                    <div class="p-3 bg-light rounded-3 text-center">
+                                        <i class="fa-solid fa-shield-cat text-success fa-2x mb-2"></i>
+                                        <h6 class="fw-bold mb-1">100% Safe</h6>
+                                        <small class="text-muted">Secure environment</small>
+                                    </div>
+                                </div>
+                                <div class="col-6">
+                                    <div class="p-3 bg-light rounded-3 text-center">
+                                        <i class="fa-solid fa-palette text-warning fa-2x mb-2"></i>
+                                        <h6 class="fw-bold mb-1">Arts & Crafts</h6>
+                                        <small class="text-muted">Unleash creativity</small>
+                                    </div>
+                                </div>
+                                <div class="col-6">
+                                    <div class="p-3 bg-light rounded-3 text-center">
+                                        <i class="fa-solid fa-users text-primary fa-2x mb-2"></i>
+                                        <h6 class="fw-bold mb-1">Expert Staff</h6>
+                                        <small class="text-muted">Caring teachers</small>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="mt-4 p-3 bg-danger-subtle rounded-3 text-danger fw-semibold">
+                                <i class="fa-solid fa-sparkles me-2"></i>Nurturing young minds, building bright futures!
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Core Pillars Section -->
+    <section class="section-padding bg-light">
+        <div class="container text-center">
+            <h2 class="section-title">Our Three Pillars</h2>
+            <p class="text-muted mb-5">At Rainbow Preschool Saphale, we structure our environment around activities that enable holistic growth.</p>
+            <div class="row g-4 justify-content-center">
+                <!-- Learn -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="card pillar-card h-100">
+                        <div class="bg-blue py-5 text-white">
+                            <i class="fa-solid fa-book-open fa-3x mb-3"></i>
+                            <h3 class="fw-bold">LEARN</h3>
+                        </div>
+                        <div class="card-body p-4">
+                            <p class="card-text text-muted">
+                                We focus on learning with fun activities. Children explore concepts through interactive toys, smart class boards, and creative curriculum designs.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Play/Nourish -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="card pillar-card h-100">
+                        <div class="bg-green py-5 text-white">
+                            <i class="fa-solid fa-apple-whole fa-3x mb-3"></i>
+                            <h3 class="fw-bold">NOURISH</h3>
+                        </div>
+                        <div class="card-body p-4">
+                            <p class="card-text text-muted">
+                                We help children nourish healthy habits. From clean drinking water practices to hand washing routines, we guide them into building clean, physical, and mental hygiene.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Celebrate -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="card pillar-card h-100">
+                        <div class="bg-red py-5 text-white">
+                            <i class="fa-solid fa-trophy fa-3x mb-3"></i>
+                            <h3 class="fw-bold">CELEBRATE</h3>
+                        </div>
+                        <div class="card-body p-4">
+                            <p class="card-text text-muted">
+                                We celebrate every achievement! Every milestone, event, festival, and individual improvement is appreciated to keep students motivated and excited.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Highlights Section -->
+    <section class="section-padding">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="section-title">Why Choose Rainbow Preschool?</h2>
+                <p class="text-muted">A sneak peek into what makes us the best place for your child's initial learning steps.</p>
+            </div>
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6">
+                    <div class="card feature-card red">
+                        <div class="feature-icon-wrapper bg-red">
+                            <i class="fa-solid fa-face-smile"></i>
+                        </div>
+                        <h4>Play-Based Learning</h4>
+                        <p class="text-muted">We teach essential concepts through play, ensuring kids are always engaged and happy to learn.</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="card feature-card orange">
+                        <div class="feature-icon-wrapper bg-orange">
+                            <i class="fa-solid fa-shield-heart"></i>
+                        </div>
+                        <h4>Safe & Nurturing Environment</h4>
+                        <p class="text-muted">Our campus has fully childproofed infrastructure and trained caretakers for complete peace of mind.</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="card feature-card yellow">
+                        <div class="feature-icon-wrapper bg-yellow">
+                            <i class="fa-solid fa-paintbrush"></i>
+                        </div>
+                        <h4>Creative Activities & Arts</h4>
+                        <p class="text-muted">Regular drawing, singing, dancing, and drama activities to spark imagination and boost self-expression.</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="card feature-card green">
+                        <div class="feature-icon-wrapper bg-green">
+                            <i class="fa-solid fa-display"></i>
+                        </div>
+                        <h4>Smart Class Experience</h4>
+                        <p class="text-muted">Audio-visual learning aids to capture interest and simplify complex concepts for toddlers.</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="card feature-card blue">
+                        <div class="feature-icon-wrapper bg-blue">
+                            <i class="fa-solid fa-chalkboard-user"></i>
+                        </div>
+                        <h4>Caring & Trained Teachers</h4>
+                        <p class="text-muted">Highly passionate, background-verified faculty specializing in early childhood teaching methods.</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="card feature-card purple">
+                        <div class="feature-icon-wrapper bg-purple">
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                        <h4>Personality & Life Skills</h4>
+                        <p class="text-muted">Focusing on speech, manners, sharing, kindness, team participation, and personal confidence building.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Admission Banner -->
+    <section class="section-padding bg-primary text-white text-center" style="background: linear-gradient(135deg, var(--primary-color) 0%, #3a7bd5 100%) !important;">
+        <div class="container">
+            <h2 class="fw-bold mb-3">Begin Your Child's Journey with Us</h2>
+            <p class="lead mb-4">Admissions are open for the academic year 2026-2027. Classes are filling up fast!</p>
+            <a href="/admission-form" class="btn btn-light btn-lg rounded-pill px-5 fw-bold text-primary shadow">
+                <i class="fa-solid fa-paper-plane me-2"></i>Fill Admission Inquiry Form
+            </a>
+        </div>
+    </section>
+
+    <div th:replace="~{layout/base :: footer}"></div>
+</body>
+</html>

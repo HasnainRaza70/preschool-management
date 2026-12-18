@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head th:replace="~{layout/base :: common-head(${title})}"></head>
+<body>
+    <div th:replace="~{layout/base :: header}"></div>
+
+    <!-- Header Banner -->
+    <section class="py-5 bg-light text-center" style="background: radial-gradient(circle at 10% 20%, #a1c4fd 0%, #c2e9fb 90%);">
+        <div class="container py-4">
+            <h1 class="fw-bold mb-2">Our School Facilities</h1>
+            <p class="text-muted lead">Explore the child-friendly facilities designed to nurture learning and ensure safety</p>
+        </div>
+    </section>
+
+    <!-- Facilities Grid -->
+    <section class="section-padding">
+        <div class="container">
+            <div class="row g-4">
+                <!-- Facility 1 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="card feature-card blue">
+                        <div class="feature-icon-wrapper bg-blue">
+                            <i class="fa-solid fa-chalkboard"></i>
+                        </div>
+                        <h4 class="fw-bold mb-3">Smart Classrooms</h4>
+                        <p class="text-muted">
+                            Our classrooms are equipped with digital audio-visual boards. Animated educational lessons capture children's focus and make reading/phonics interactive and fun.
+                        </p>
+                    </div>
+                </div>
+                <!-- Facility 2 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="card feature-card red">
+                        <div class="feature-icon-wrapper bg-red">
+                            <i class="fa-solid fa-puzzle-piece"></i>
+                        </div>
+                        <h4 class="fw-bold mb-3">Creative Play Zone</h4>
+                        <p class="text-muted">
+                            An indoor activity room packed with child-safe educational toys, block building blocks, patterns, and puzzles to develop analytical and fine motor skills.
+                        </p>
+                    </div>
+                </div>
+                <!-- Facility 3 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="card feature-card green">
+                        <div class="feature-icon-wrapper bg-green">
+                            <i class="fa-solid fa-book-open-reader"></i>
+                        </div>
+                        <h4 class="fw-bold mb-3">Library & Story Area</h4>
+                        <p class="text-muted">
+                            A colorful reading corner with a rich collection of moral stories, colorful picture books, and nursery rhyme audiobooks to encourage listening habits.
+                        </p>
+                    </div>
+                </div>
+                <!-- Facility 4 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="card feature-card orange">
+                        <div class="feature-icon-wrapper bg-orange">
+                            <i class="fa-solid fa-palette"></i>
+                        </div>
+                        <h4 class="fw-bold mb-3">Art & Craft Corner</h4>
+                        <p class="text-muted">
+                            Dedicated drawing and clay modeling spaces where students play with child-friendly paints and dough. Great for strengthening creative finger muscles!
+                        </p>
+                    </div>
+                </div>
+                <!-- Facility 5 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="card feature-card yellow">
+                        <div class="feature-icon-wrapper bg-yellow">
+                            <i class="fa-solid fa-kit-medical"></i>
+                        </div>
+                        <h4 class="fw-bold mb-3">Health & First Aid</h4>
+                        <p class="text-muted">
+                            We have an on-site nurse and a fully equipped first-aid kit. Routine height, weight, and general health monitoring charts are maintained for all students.
+                        </p>
+                    </div>
+                </div>
+                <!-- Facility 6 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="card feature-card purple">
+                        <div class="feature-icon-wrapper bg-purple">
+                            <i class="fa-solid fa-hands-bubbles"></i>
+                        </div>
+                        <h4 class="fw-bold mb-3">Hygiene & Sanitization</h4>
+                        <p class="text-muted">
+                            Clean drinking water filtration systems and child-height washbasins. Our classrooms and playrooms are sanitized daily to ensure health and hygiene.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to action -->
+    <section class="section-padding bg-light text-center border-top">
+        <div class="container">
+            <h3 class="fw-bold mb-3">Want to visit our campus?</h3>
+            <p class="text-muted mb-4">We organize personalized school tours for parents. Get in touch with us to schedule a visit.</p>
+            <a href="/contact" class="btn navbar-btn btn-lg">
+                <i class="fa-solid fa-calendar-check me-2"></i>Schedule Campus Tour
+            </a>
+        </div>
+    </section>
+
+    <div th:replace="~{layout/base :: footer}"></div>
+</body>
+</html>
